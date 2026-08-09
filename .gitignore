@@ -1,0 +1,52 @@
+# Patient-level and processed datasets
+
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# Data files
+
+*.csv
+*.tsv
+*.xlsx
+*.xls
+*.parquet
+*.feather
+
+# Model artefacts
+
+models/*
+!models/.gitkeep
+*.pkl
+*.pickle
+*.joblib
+*.h5
+*.onnx
+
+# Notebook checkpoints
+
+.ipynb_checkpoints/
+
+# Python cache
+
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+
+.env
+.env.*
+.venv/
+venv/
+
+# Editors
+
+.vscode/
+.idea/
+
+# Operating system files
+
+.DS_Store
+Thumbs.db
+desktop.ini
